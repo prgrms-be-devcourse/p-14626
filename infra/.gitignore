@@ -1,0 +1,7 @@
+.idea
+.terraform
+.pem
+.terraform.lock.hcl
+.terraform.tstate
+.terraform.tstate.backup
+secrets.tf
